@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Hauchiwa.Cli/Hauchiwa.Cli.csproj" />
+  <Project Path="Hauchiwa.Core/Hauchiwa.Core.csproj" />
+  <Project Path="Hauchiwa.Tests/Hauchiwa.Tests.csproj" />
+</Solution>
